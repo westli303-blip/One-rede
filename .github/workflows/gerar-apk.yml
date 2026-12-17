@@ -26,4 +26,4 @@ jobs:
       - name: Publicar
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "v${{ github.run_number }}" OneRede.apk --title "One Rede ${{ github.run_number }}" --notes "APK para Android 10+"
+        run: gh release create "v${{ github.run_number }}" OneRede.apk --title "One Rede ${{ github.run_number }}" --notes "APK para Android 10+
